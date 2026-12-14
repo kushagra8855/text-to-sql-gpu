@@ -21,6 +21,8 @@ Run: 2026-12-15T01:44:03+05:30
 - Each output was compared with a hand-written reference query on the same database. The recorded queries were subsequently rechecked using stricter scoring: row order is checked for question 1, which requests a sort; otherwise it is ignored. A consistent column permutation and extra columns are allowed, and numbers are rounded to two decimals. All pass/fail results were unchanged. A match on this small dataset does not prove SQL is generally correct.
 - Results may vary with hardware, model, input, and database. Review SQL and results before relying on them.
 
+The earlier interactive tests reported generation time separately from request wall time and table-selection time. For example, the low-stock question showed 1.48 s of generation, 4.63 s for the SQL request, and 7.55 s including table selection. This report's rerun used a different workflow that also reviews the SQL, and took 14.16 s end-to-end for that question. These timings measure different stages and the model generated different SQL, so they are not directly comparable as a speedup or slowdown.
+
 ## Results
 
 | # | Result | End-to-end seconds | SQL model calls |

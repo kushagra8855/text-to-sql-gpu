@@ -120,3 +120,7 @@ python -m unittest -v
 ```
 
 Tests mock Ollama; they do not measure real model quality, speed, or GPU placement.
+
+## License
+
+This project is available under the [MIT License](LICENSE). Model weights are separate and subject to their own licenses.
