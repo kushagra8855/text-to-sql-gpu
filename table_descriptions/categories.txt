@@ -1,0 +1,4 @@
+Table: categories
+One row per product category.
+category_id INTEGER: Primary key, unique category identifier.
+name TEXT: Unique category name. Values in this dataset: Electronics, Home Office, Books, Accessories.

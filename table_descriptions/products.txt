@@ -1,0 +1,7 @@
+Table: products
+One row per product.
+product_id INTEGER: Primary key, unique product identifier.
+category_id INTEGER: Foreign key to categories.category_id.
+name TEXT: Product name.
+list_price REAL: Current price per unit, not necessarily the price paid on past orders.
+stock_quantity INTEGER: Current units available in stock.

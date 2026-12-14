@@ -1,0 +1,7 @@
+Table: payments
+One row per payment attempt. An order can have multiple payment attempts.
+payment_id INTEGER: Primary key, unique payment identifier.
+order_id INTEGER: Foreign key to orders.order_id.
+payment_date TEXT: Payment date in YYYY-MM-DD format.
+amount REAL: Amount of this payment attempt.
+status TEXT: Payment status. Allowed values: completed, failed, refunded.

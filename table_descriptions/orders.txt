@@ -1,0 +1,6 @@
+Table: orders
+One row per customer order. Revenue is calculated from order_items, not this table.
+order_id INTEGER: Primary key, unique order identifier.
+customer_id INTEGER: Foreign key to customers.customer_id.
+order_date TEXT: Date the order was placed, in YYYY-MM-DD format.
+status TEXT: Fulfillment status. Allowed values: delivered, shipped, pending, cancelled.

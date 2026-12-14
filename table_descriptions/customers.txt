@@ -1,0 +1,6 @@
+Table: customers
+One row per customer.
+customer_id INTEGER: Primary key, unique customer identifier.
+name TEXT: Customer's name.
+city TEXT: Customer's city. Values in this dataset: Mumbai, London, Singapore, New York.
+signup_date TEXT: Signup date in YYYY-MM-DD format.

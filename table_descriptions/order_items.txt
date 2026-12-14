@@ -1,0 +1,6 @@
+Table: order_items
+One row per product in an order. The primary key is (order_id, product_id).
+order_id INTEGER: Foreign key to orders.order_id.
+product_id INTEGER: Foreign key to products.product_id.
+quantity INTEGER: Positive number of units purchased.
+unit_price REAL: Historical selling price per unit for this order, not the current list price. Line revenue is quantity * unit_price.

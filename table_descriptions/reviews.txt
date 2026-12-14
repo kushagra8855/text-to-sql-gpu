@@ -1,0 +1,7 @@
+Table: reviews
+One row per customer and product review; each customer can review a product at most once.
+review_id INTEGER: Primary key, unique review identifier.
+customer_id INTEGER: Foreign key to customers.customer_id.
+product_id INTEGER: Foreign key to products.product_id.
+rating INTEGER: Review rating. Allowed values: 1, 2, 3, 4, 5.
+review_date TEXT: Date of review in YYYY-MM-DD format.

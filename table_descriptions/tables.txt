@@ -1,0 +1,7 @@
+customers: People who signed up, including their city and signup date.
+categories: Product categories used to group products.
+products: Products, their categories, current list prices, and stock quantities.
+orders: Customer orders, their dates, and fulfillment statuses.
+order_items: Products and quantities in each order, with historical selling prices.
+payments: Payment attempts for orders, including amounts, dates, and statuses.
+reviews: Customer ratings of products and review dates.
